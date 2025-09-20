@@ -84,25 +84,25 @@
 
     <meta name="theme-color" content="#333333">
 
-    <link rel="canonical" href="https://banksampah.smansapoke.sch.id/">
+    <link rel="canonical" href="https://pvlo-bkk.dld.go.th/">
 
    <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "GOODTOGEL | DAftar 5 Situs Toto Togel Online Resmi Terpecaya DAn 10 Bandar Togel Terbesar Hadiah 4D 10 Juta",
-  "image": "https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/pubtogel-logo_hgcpru.png",
+  "image": "https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/GOODTOGEL-logo_hgcpru.png",
   "description": "GOODTOGEL DAftar 5 Situs Toto Togel Online Resmi Terpecaya DAn 10 Bandar Togel Terbesar Hadiah 4D 10 Juta merupakan situs togel terpercaya yang sediakan pasaran togel terlengkap dan resmi di indonesia.",
   "brand": {
     "@type": "Brand",
-    "name": "PUBTOGEL"
+    "name": "GOODTOGEL"
   },
-  "sku": "PUBTOGEL",
+  "sku": "GOODTOGEL",
   "mpn": "TOGEL",
-  "url": "https://banksampah.smansapoke.sch.id/",
+  "url": "https://pvlo-bkk.dld.go.th/",
   "offers": {
     "@type": "Offer",
-    "url": "https://banksampah.smansapoke.sch.id/",
+    "url": "https://pvlo-bkk.dld.go.th/",
     "priceCurrency": "USD",
     "price": "0.00",
     "priceValidUntil": "2025-12-31",
@@ -110,7 +110,7 @@
     "availability": "https://schema.org/InStock",
     "seller": {
       "@type": "Organization",
-      "name": "PUBTOGEL"
+      "name": "GOODTOGEL"
     }
   },
   "aggregateRating": {
@@ -155,62 +155,62 @@
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "PUBTOGEL",
-      "item": "https://banksampah.smansapoke.sch.id/"
+      "name": "GOODTOGEL",
+      "item": "https://pvlo-bkk.dld.go.th/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "SITUS TOGEL",
-      "item": "https://banksampah.smansapoke.sch.id/"
+      "item": "https://pvlo-bkk.dld.go.th/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "TOGEL",
-      "item": "https://banksampah.smansapoke.sch.id/"
+      "item": "https://pvlo-bkk.dld.go.th/"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "TOTO TOGEL",
-      "item": "https://banksampah.smansapoke.sch.id/"
+      "item": "https://pvlo-bkk.dld.go.th/"
     },
     {
       "@type": "ListItem",
       "position": 5,
       "name": "SITUS TOGEL RESMI",
-      "item": "https://banksampah.smansapoke.sch.id/"
+      "item": "https://pvlo-bkk.dld.go.th/"
     },
     {
       "@type": "ListItem",
       "position": 6,
       "name": "BANDAR TOGEL",
-      "item": "https://banksampah.smansapoke.sch.id/"
+      "item": "https://pvlo-bkk.dld.go.th/"
     },
     {
       "@type": "ListItem",
       "position": 7,
       "name": "TOTO TOGEL",
-      "item": "https://banksampah.smansapoke.sch.id/"
+      "item": "https://pvlo-bkk.dld.go.th/"
     },
     {
       "@type": "ListItem",
       "position": 8,
-      "name": "LINK GACOR PUBTOGEL",
-      "item": "https://banksampah.smansapoke.sch.id/"
+      "name": "LINK GACOR GOODTOGEL",
+      "item": "https://pvlo-bkk.dld.go.th/"
     },
     {
       "@type": "ListItem",
       "position": 9,
       "name": "LINK MAXWIN",
-      "item": "https://banksampah.smansapoke.sch.id/"
+      "item": "https://pvlo-bkk.dld.go.th/"
     },
     {
       "@type": "ListItem",
       "position": 10,
       "name": "SLOT TERPERCAYA",
-      "item": "https://banksampah.smansapoke.sch.id/"
+      "item": "https://pvlo-bkk.dld.go.th/"
     }
   ]
 }
@@ -221,9 +221,9 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "PUBTOGEL",
-  "url": "https://banksampah.smansapoke.sch.id/",
-  "logo": "https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/pubtogel-logo_hgcpru.png",
+  "name": "GOODTOGEL",
+  "url": "https://pvlo-bkk.dld.go.th/",
+  "logo": "https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/GOODTOGEL-logo_hgcpru.png",
   "sameAs": [
     "https://www.facebook.com/rajaakurat",
     "https://twitter.com/rajaakurat",
@@ -255,7 +255,7 @@
     <meta property="og:description"
         content="GOODTOGEL DAftar 5 Situs Toto Togel Online Resmi Terpecaya DAn 10 Bandar Togel Terbesar Hadiah 4D 10 Juta merupakan situs togel terpercaya yang sediakan pasaran togel terlengkap dan resmi di indonesia.">
     <meta property="og:image" content="https://res.cloudinary.com/dbzqmrybn/image/upload/v1757424496/toto_togel_dopc1o.jpg">
-    <meta property="og:url" content="https://banksampah.smansapoke.sch.id/">
+    <meta property="og:url" content="https://pvlo-bkk.dld.go.th/">
     <meta property="og:type" content="website">
 
     <!-- Twitter Card -->
@@ -265,11 +265,11 @@
     <meta name="twitter:image" content="https://res.cloudinary.com/dbzqmrybn/image/upload/v1757424496/toto_togel_dopc1o.jpg">
     <meta property="og:title" content="GOODTOGEL | DAftar 5 Situs Toto Togel Online Resmi Terpecaya DAn 10 Bandar Togel Terbesar Hadiah 4D 10 Juta">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://banksampah.smansapoke.sch.id/">
+    <meta property="og:url" content="https://pvlo-bkk.dld.go.th/">
     <meta property="og:image" content="https://res.cloudinary.com/dbzqmrybn/image/upload/v1757424496/toto_togel_dopc1o.jpg" />
     <meta property="og:description"
         content="GOODTOGEL DAftar 5 Situs Toto Togel Online Resmi Terpecaya DAn 10 Bandar Togel Terbesar Hadiah 4D 10 Juta merupakan situs togel terpercaya yang sediakan pasaran togel terlengkap dan resmi di indonesia.">
-    <meta property="og:site_name" content="PUBTOGEL">
+    <meta property="og:site_name" content="GOODTOGEL">
     <meta name="csrf-param" content="authenticity_token">
     <meta name="csrf-token"
         content="o7V7LGbBjnF9HgzqsCOek0VUbYNaqFcrL72zjeu3cGTv2_7pn5UklFm7XFtDaDCfkbbeD4zdIzwPzjrUhXtbHQ">
@@ -705,7 +705,7 @@
         <div class="page__off-canvas--left overflow" bis_skin_checked="1">
             <div class="off-canvas-left js-off-canvas-left" bis_skin_checked="1">
                 <div class="off-canvas-left__top" bis_skin_checked="1">
-                    <a href="https://banksampah.smansapoke.sch.id/">PUBTOGEL</a>
+                    <a href="https://pvlo-bkk.dld.go.th/">GOODTOGEL</a>
                 </div>
 
                 <div class="off-canvas-left__current-site -color-themeforest" bis_skin_checked="1">
@@ -715,36 +715,36 @@
 
                     <a class="off-canvas-left__current-site-toggle -white-arrow -color-themeforest" data-view="dropdown"
                         data-dropdown-target=".off-canvas-left__sites"
-                        href="https://banksampah.smansapoke.sch.id/"></a>
+                        href="https://pvlo-bkk.dld.go.th/"></a>
                 </div>
 
                 <div class="off-canvas-left__sites is-hidden" id="off-canvas-sites" bis_skin_checked="1">
-                    <a class="off-canvas-left__site" href="hhttps://banksampah.smansapoke.sch.id/">
+                    <a class="off-canvas-left__site" href="hhttps://pvlo-bkk.dld.go.th/">
                         <span class="off-canvas-left__site-title">
                             Code
                         </span>
                         <i class="e-icon -icon-right-open"></i>
-                    </a> <a class="off-canvas-left__site" href="https://banksampah.smansapoke.sch.id/">
+                    </a> <a class="off-canvas-left__site" href="https://pvlo-bkk.dld.go.th/">
                         <span class="off-canvas-left__site-title">
                             Video
                         </span>
                         <i class="e-icon -icon-right-open"></i>
-                    </a> <a class="off-canvas-left__site" href="https://banksampah.smansapoke.sch.id/">
+                    </a> <a class="off-canvas-left__site" href="https://pvlo-bkk.dld.go.th/">
                         <span class="off-canvas-left__site-title">
                             Audio
                         </span>
                         <i class="e-icon -icon-right-open"></i>
-                    </a> <a class="off-canvas-left__site" href="https://banksampah.smansapoke.sch.id/">
+                    </a> <a class="off-canvas-left__site" href="https://pvlo-bkk.dld.go.th/">
                         <span class="off-canvas-left__site-title">
                             Graphics
                         </span>
                         <i class="e-icon -icon-right-open"></i>
-                    </a> <a class="off-canvas-left__site" href="https://banksampah.smansapoke.sch.id/">
+                    </a> <a class="off-canvas-left__site" href="https://pvlo-bkk.dld.go.th/">
                         <span class="off-canvas-left__site-title">
                             Photos
                         </span>
                         <i class="e-icon -icon-right-open"></i>
-                    </a> <a class="off-canvas-left__site" href="https://banksampah.smansapoke.sch.id/">
+                    </a> <a class="off-canvas-left__site" href="https://pvlo-bkk.dld.go.th/">
                         <span class="off-canvas-left__site-title">
                             3D Files
                         </span>
@@ -753,7 +753,7 @@
                 </div>
 
                 <div class="off-canvas-left__search" bis_skin_checked="1">
-                    <form id="search" action="https://banksampah.smansapoke.sch.id/" accept-charset="UTF-8"
+                    <form id="search" action="https://pvlo-bkk.dld.go.th/" accept-charset="UTF-8"
                         method="get">
                         <div class="search-field -border-none" bis_skin_checked="1">
                             <div class="search-field__input" bis_skin_checked="1">
@@ -772,42 +772,42 @@
                     <li>
                         <a class="off-canvas-category-link" data-view="dropdown"
                             data-dropdown-target="#off-canvas-all-items"
-                            href="https://banksampah.smansapoke.sch.id/">
+                            href="https://pvlo-bkk.dld.go.th/">
                             All Items
                         </a>
                         <ul class="is-hidden" id="off-canvas-all-items">
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Popular Files</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Popular Files</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Featured Files</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Featured Files</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Top New Files</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Top New Files</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Follow Feed</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Follow Feed</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Top Authors</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Top Authors</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Top New
+                                    href="https://pvlo-bkk.dld.go.th/">Top New
                                     Authors</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Public Collections</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Public Collections</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">View All Categories</a>
+                                    href="https://pvlo-bkk.dld.go.th/">View All Categories</a>
                             </li>
                         </ul>
 
@@ -815,88 +815,88 @@
                     <li>
                         <a class="off-canvas-category-link" data-view="dropdown"
                             data-dropdown-target="#off-canvas-wordpress"
-                            href="https://banksampah.smansapoke.sch.id/">
+                            href="https://pvlo-bkk.dld.go.th/">
                             WordPress
                         </a>
                         <ul class="is-hidden" id="off-canvas-wordpress">
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Show all
+                                    href="https://pvlo-bkk.dld.go.th/">Show all
                                     WordPress</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Popular Items</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Popular Items</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Blog /
+                                    href="https://pvlo-bkk.dld.go.th/">Blog /
                                     Magazine</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">BuddyPress</a>
+                                    href="https://pvlo-bkk.dld.go.th/">BuddyPress</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Corporate</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Corporate</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Creative</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Creative</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Directory &amp; Listings</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Directory &amp; Listings</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">eCommerce</a>
+                                    href="https://pvlo-bkk.dld.go.th/">eCommerce</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Education</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Education</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Elementor</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Elementor</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Entertainment</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Entertainment</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Mobile</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Mobile</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Nonprofit</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Nonprofit</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Real
+                                    href="https://pvlo-bkk.dld.go.th/">Real
                                     Estate</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Retail</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Retail</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Technology</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Technology</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Wedding</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Wedding</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Miscellaneous</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Miscellaneous</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">WordPress Plugins</a>
+                                    href="https://pvlo-bkk.dld.go.th/">WordPress Plugins</a>
                             </li>
                         </ul>
 
@@ -904,21 +904,21 @@
                     <li>
                         <a class="off-canvas-category-link" data-view="dropdown"
                             data-dropdown-target="#off-canvas-elementor"
-                            href="https://banksampah.smansapoke.sch.id/">
+                            href="https://pvlo-bkk.dld.go.th/">
                             Elementor
                         </a>
                         <ul class="is-hidden" id="off-canvas-elementor">
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Template Kits</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Template Kits</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Plugins</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Plugins</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Themes</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Themes</a>
                             </li>
                         </ul>
 
@@ -926,72 +926,72 @@
                     <li>
 
                         <a class="off-canvas-category-link--empty"
-                            href="https://banksampah.smansapoke.sch.id/">
+                            href="https://pvlo-bkk.dld.go.th/">
                             Hosting
                         </a>
                     </li>
                     <li>
                         <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-html"
-                            href="https://banksampah.smansapoke.sch.id/">
+                            href="https://pvlo-bkk.dld.go.th/">
                             HTML
                         </a>
                         <ul class="is-hidden" id="off-canvas-html">
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Show all
+                                    href="https://pvlo-bkk.dld.go.th/">Show all
                                     HTML</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Popular Items</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Popular Items</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Admin Templates</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Admin Templates</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Corporate</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Corporate</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Creative</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Creative</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Entertainment</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Entertainment</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Mobile</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Mobile</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Nonprofit</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Nonprofit</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Personal</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Personal</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Retail</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Retail</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Specialty Pages</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Specialty Pages</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Technology</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Technology</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Wedding</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Wedding</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Miscellaneous</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Miscellaneous</a>
                             </li>
                         </ul>
 
@@ -999,42 +999,42 @@
                     <li>
                         <a class="off-canvas-category-link" data-view="dropdown"
                             data-dropdown-target="#off-canvas-shopify"
-                            href="https://banksampah.smansapoke.sch.id/">
+                            href="https://pvlo-bkk.dld.go.th/">
                             Shopify
                         </a>
                         <ul class="is-hidden" id="off-canvas-shopify">
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Show all
+                                    href="https://pvlo-bkk.dld.go.th/">Show all
                                     Shopify</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Popular Items</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Popular Items</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Fashion</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Fashion</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Shopping</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Shopping</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Health &amp; Beauty</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Health &amp; Beauty</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Technology</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Technology</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Entertainment</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Entertainment</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Miscellaneous</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Miscellaneous</a>
                             </li>
                         </ul>
 
@@ -1042,91 +1042,91 @@
                     <li>
 
                         <a class="off-canvas-category-link--empty"
-                            href="https://banksampah.smansapoke.sch.id/">
+                            href="https://pvlo-bkk.dld.go.th/">
                             Jamstack
                         </a>
                     </li>
                     <li>
                         <a class="off-canvas-category-link" data-view="dropdown"
                             data-dropdown-target="#off-canvas-marketing"
-                            href="https://banksampah.smansapoke.sch.id/">
+                            href="https://pvlo-bkk.dld.go.th/">
                             Marketing
                         </a>
                         <ul class="is-hidden" id="off-canvas-marketing">
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Show all
+                                    href="https://pvlo-bkk.dld.go.th/">Show all
                                     Marketing</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Popular Items</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Popular Items</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Email Templates</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Email Templates</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Landing Pages</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Landing Pages</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Unbounce Landing Pages</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Unbounce Landing Pages</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
                         <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-cms"
-                            href="https://banksampah.smansapoke.sch.id/">
+                            href="https://pvlo-bkk.dld.go.th/">
                             CMS
                         </a>
                         <ul class="is-hidden" id="off-canvas-cms">
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Show all CMS</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Show all CMS</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Popular Items</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Popular Items</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Concrete5</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Concrete5</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Drupal</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Drupal</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">HubSpot CMS Hub</a>
+                                    href="https://pvlo-bkk.dld.go.th/">HubSpot CMS Hub</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Joomla</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Joomla</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">MODX
+                                    href="https://pvlo-bkk.dld.go.th/">MODX
                                     Themes</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Moodle</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Moodle</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Webflow</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Webflow</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Weebly</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Weebly</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Miscellaneous</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Miscellaneous</a>
                             </li>
                         </ul>
 
@@ -1134,71 +1134,71 @@
                     <li>
                         <a class="off-canvas-category-link" data-view="dropdown"
                             data-dropdown-target="#off-canvas-ecommerce"
-                            href="https://banksampah.smansapoke.sch.id/">
+                            href="https://pvlo-bkk.dld.go.th/">
                             eCommerce
                         </a>
                         <ul class="is-hidden" id="off-canvas-ecommerce">
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Show all
+                                    href="https://pvlo-bkk.dld.go.th/">Show all
                                     eCommerce</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Popular Items</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Popular Items</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">WooCommerce</a>
+                                    href="https://pvlo-bkk.dld.go.th/">WooCommerce</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">BigCommerce</a>
+                                    href="https://pvlo-bkk.dld.go.th/">BigCommerce</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Drupal Commerce</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Drupal Commerce</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Easy Digital Downloads</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Easy Digital Downloads</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Ecwid</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Ecwid</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Magento</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Magento</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">OpenCart</a>
+                                    href="https://pvlo-bkk.dld.go.th/">OpenCart</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">PrestaShop</a>
+                                    href="https://pvlo-bkk.dld.go.th/">PrestaShop</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Shopify</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Shopify</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Ubercart</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Ubercart</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">VirtueMart</a>
+                                    href="https://pvlo-bkk.dld.go.th/">VirtueMart</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Zen
+                                    href="https://pvlo-bkk.dld.go.th/">Zen
                                     Cart</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Miscellaneous</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Miscellaneous</a>
                             </li>
                         </ul>
 
@@ -1206,30 +1206,30 @@
                     <li>
                         <a class="off-canvas-category-link" data-view="dropdown"
                             data-dropdown-target="#off-canvas-ui-templates"
-                            href="https://banksampah.smansapoke.sch.id/">
+                            href="https://pvlo-bkk.dld.go.th/">
                             UI Templates
                         </a>
                         <ul class="is-hidden" id="off-canvas-ui-templates">
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Popular Items</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Popular Items</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Figma</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Figma</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Adobe
+                                    href="https://pvlo-bkk.dld.go.th/">Adobe
                                     XD</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Photoshop</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Photoshop</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Sketch</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Sketch</a>
                             </li>
                         </ul>
 
@@ -1237,56 +1237,56 @@
                     <li>
 
                         <a class="off-canvas-category-link--empty"
-                            href="https://banksampah.smansapoke.sch.id/">
+                            href="https://pvlo-bkk.dld.go.th/">
                             Plugins
                         </a>
                     </li>
                     <li>
                         <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-more"
-                            href="https://banksampah.smansapoke.sch.id/">
+                            href="https://pvlo-bkk.dld.go.th/">
                             More
                         </a>
                         <ul class="is-hidden" id="off-canvas-more">
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Blogging</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Blogging</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Courses</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Courses</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Facebook Templates</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Facebook Templates</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Free Elementor Templates</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Free Elementor Templates</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Free
+                                    href="https://pvlo-bkk.dld.go.th/">Free
                                     WordPress Themes</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Forums</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Forums</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Ghost
+                                    href="https://pvlo-bkk.dld.go.th/">Ghost
                                     Themes</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub"
-                                    href="https://banksampah.smansapoke.sch.id/">Tumblr</a>
+                                    href="https://pvlo-bkk.dld.go.th/">Tumblr</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub external-link elements-nav__category-link"
                                     target="_blank"
                                     data-analytics-view-payload="{&quot;eventName&quot;:&quot;view_promotion&quot;,&quot;contextDetail&quot;:&quot;sub nav&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionName&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}"
                                     data-analytics-click-payload="{&quot;eventName&quot;:&quot;select_promotion&quot;,&quot;contextDetail&quot;:&quot;sub nav&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionName&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}"
-                                    href="https://banksampah.smansapoke.sch.id/">Unlimited
+                                    href="https://pvlo-bkk.dld.go.th/">Unlimited
                                     Creative Assets</a>
                             </li>
                         </ul>
@@ -1297,7 +1297,7 @@
                         <a class="elements-nav__category-link external-link" target="_blank"
                             data-analytics-view-payload="{&quot;eventName&quot;:&quot;view_promotion&quot;,&quot;contextDetail&quot;:&quot;site switcher&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionName&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}"
                             data-analytics-click-payload="{&quot;eventName&quot;:&quot;select_promotion&quot;,&quot;contextDetail&quot;:&quot;site switcher&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionName&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}"
-                            href="https://banksampah.smansapoke.sch.id/">Unlimited
+                            href="https://pvlo-bkk.dld.go.th/">Unlimited
                             Downloads</a>
                     </li>
 
@@ -1309,7 +1309,7 @@
 
         <div class="page__off-canvas--right overflow" bis_skin_checked="1">
             <div class="off-canvas-right" bis_skin_checked="1">
-                <a class="off-canvas-right__link--cart" href="https://banksampah.smansapoke.sch.id/">
+                <a class="off-canvas-right__link--cart" href="https://pvlo-bkk.dld.go.th/">
                     Guest Cart
                     <div class="shopping-cart-summary is-empty" data-view="cartCount" bis_skin_checked="1">
                         <span class="js-cart-summary-count shopping-cart-summary__count">0</span>
@@ -1336,7 +1336,7 @@
                         <div class="site-header__mini is-hidden-desktop" bis_skin_checked="1">
                             <div class="header-mini" bis_skin_checked="1">
                                 <div class="header-mini__button--cart" bis_skin_checked="1">
-                                    <a class="btn btn--square" href="https://banksampah.smansapoke.sch.id/">
+                                    <a class="btn btn--square" href="https://pvlo-bkk.dld.go.th/">
                                         <svg width="14px" height="14px" viewBox="0 0 14 14"
                                             class="header-mini__button-cart-icon" xmlns="http://www.w3.org/2000/svg"
                                             aria-labelledby="title" role="img">
@@ -1356,7 +1356,7 @@
                                 </div>
                                 <div class="header-mini__button--account" bis_skin_checked="1">
                                     <a class="btn btn--square" data-view="offCanvasNavToggle" data-off-canvas="right"
-                                        href="https://banksampah.smansapoke.sch.id/">
+                                        href="https://pvlo-bkk.dld.go.th/">
                                         <i class="e-icon -icon-person"></i>
                                         <span class="is-hidden">Account</span>
                                     </a>
@@ -1364,16 +1364,16 @@
 
                                 <div class="header-mini__button--categories" bis_skin_checked="1">
                                     <a class="btn btn--square" data-view="offCanvasNavToggle" data-off-canvas="left"
-                                        href="https://banksampah.smansapoke.sch.id/">
+                                        href="https://pvlo-bkk.dld.go.th/">
                                         <i class="e-icon -icon-hamburger"></i>
                                         <span class="is-hidden">Sites, Search &amp; Categories</span>
                                     </a>
                                 </div>
 
                                 <div class="header-mini__logo" bis_skin_checked="1">
-                                    <a href="https://banksampah.smansapoke.sch.id/">
+                                    <a href="https://pvlo-bkk.dld.go.th/">
                                         <img alt="Logo Raja"
-                                            src="https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/pubtogel-logo_hgcpru.png"
+                                            src="https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/GOODTOGEL-logo_hgcpru.png"
                                             style="height:40px; width:auto; display:inline-block;">
                                     </a>
                                 </div>
@@ -1388,25 +1388,25 @@
 
                             <div class="grid-container -layout-wide" bis_skin_checked="1">
                                 <div class="global-header__wrapper" bis_skin_checked="1">
-                                    <a href="https://banksampah.smansapoke.sch.id/">
-                                        <img height="50" alt="PUBTOGEL" class="global-header__logo"
-                                            src="https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/pubtogel-logo_hgcpru.png">
+                                    <a href="https://pvlo-bkk.dld.go.th/">
+                                        <img height="50" alt="GOODTOGEL" class="global-header__logo"
+                                            src="https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/GOODTOGEL-logo_hgcpru.png">
                                     </a>
                                     <nav class="global-header-menu" role="navigation">
                                         <ul class="global-header-menu__list">
                                             <li class="global-header-menu__list-item">
                                                 <a class="global-header-menu__link"
-                                                    href="https://banksampah.smansapoke.sch.id/">
+                                                    href="https://pvlo-bkk.dld.go.th/">
                                                     <span class="global-header-menu__link-text">
-                                                        LOGIN PUBTOGEL
+                                                        LOGIN GOODTOGEL
                                                     </span>
                                                 </a>
                                             </li>
                                             <li class="global-header-menu__list-item">
                                                 <a class="global-header-menu__link"
-                                                    href="https://banksampah.smansapoke.sch.id/">
+                                                    href="https://pvlo-bkk.dld.go.th/">
                                                     <span class="global-header-menu__link-text">
-                                                        DAFTAR PUBTOGEL
+                                                        DAFTAR GOODTOGEL
                                                     </span>
                                                 </a>
                                             </li>
@@ -1415,7 +1415,7 @@
                                             <li data-view="globalHeaderMenuDropdownHandler"
                                                 class="global-header-menu__list-item--with-dropdown">
                                                 <a data-lazy-load-trigger="mouseover" class="global-header-menu__link"
-                                                    href="https://banksampah.smansapoke.sch.id/">
+                                                    href="https://pvlo-bkk.dld.go.th/">
                                                     <svg width="16px" height="16px" viewBox="0 0 16 16"
                                                         class="global-header-menu__icon"
                                                         xmlns="http://www.w3.org/2000/svg" aria-labelledby="title"
@@ -1433,7 +1433,7 @@
                                                 </a>
                                             <li class="global-header-menu__list-item -background-light -border-radius">
                                                 <a id="spec-link-cart" class="global-header-menu__link h-pr1"
-                                                    href="https://banksampah.smansapoke.sch.id/">
+                                                    href="https://pvlo-bkk.dld.go.th/">
 
                                                     <svg width="16px" height="16px" viewBox="0 0 16 16"
                                                         class="global-header-menu__icon global-header-menu__icon-cart"
@@ -1455,7 +1455,7 @@
 
                                             <li class="global-header-menu__list-item -background-light -border-radius">
                                                 <a class="global-header-menu__link h-pl1" data-view="modalAjax"
-                                                    href="https://banksampah.smansapoke.sch.id/">
+                                                    href="https://pvlo-bkk.dld.go.th/">
                                                     <span id="spec-user-username" class="global-header-menu__link-text">
                                                         SITUS TOGEL RESMI
                                                     </span>
@@ -1475,31 +1475,31 @@
                                     <nav class="header-site-titles__container">
                                         <div class="header-site-titles__site" bis_skin_checked="1">
                                             <a class="header-site-titles__link t-link is-active" alt="Web Templates"
-                                                href="https://banksampah.smansapoke.sch.id/">PUBTOGEL</a>
+                                                href="https://pvlo-bkk.dld.go.th/">GOODTOGEL</a>
                                         </div>
                                         <div class="header-site-titles__site" bis_skin_checked="1">
                                             <a class="header-site-titles__link t-link" alt="Code"
-                                                href="https://banksampah.smansapoke.sch.id/">DAFTAR PUBTOGEL</a>
+                                                href="https://pvlo-bkk.dld.go.th/">DAFTAR GOODTOGEL</a>
                                         </div>
                                         <div class="header-site-titles__site" bis_skin_checked="1">
                                             <a class="header-site-titles__link t-link" alt="Video"
-                                                href="https://banksampah.smansapoke.sch.id/">LOGIN PUBTOGEL</a>
+                                                href="https://pvlo-bkk.dld.go.th/">LOGIN GOODTOGEL</a>
                                         </div>
                                         <div class="header-site-titles__site" bis_skin_checked="1">
                                             <a class="header-site-titles__link t-link" alt="Music"
-                                                href="https://banksampah.smansapoke.sch.id/">LINK PUBTOGEL</a>
+                                                href="https://pvlo-bkk.dld.go.th/">LINK GOODTOGEL</a>
                                         </div>
                                         <div class="header-site-titles__site" bis_skin_checked="1">
                                             <a class="header-site-titles__link t-link" alt="Graphics"
-                                                href="https://banksampah.smansapoke.sch.id/">SITUS TOGEL MUDAH JP</a>
+                                                href="https://pvlo-bkk.dld.go.th/">SITUS TOGEL MUDAH JP</a>
                                         </div>
                                         <div class="header-site-titles__site" bis_skin_checked="1">
                                             <a class="header-site-titles__link t-link" alt="Photos"
-                                                href="https://banksampah.smansapoke.sch.id/">SITUS TOGEL</a>
+                                                href="https://pvlo-bkk.dld.go.th/">SITUS TOGEL</a>
                                         </div>
                                         <div class="header-site-titles__site" bis_skin_checked="1">
                                             <a class="header-site-titles__link t-link" alt="3D Files"
-                                                href="https://banksampah.smansapoke.sch.id/">TOGEL</a>
+                                                href="https://pvlo-bkk.dld.go.th/">TOGEL</a>
                                         </div>
 
                                         <div class="header-site-titles__site elements-nav__container"
@@ -1508,7 +1508,7 @@
                                                 href="https://elements.envato.com/?utm_campaign=elements_mkt-switcher_31JUL2024&amp;utm_content=tf_item_8988002&amp;utm_medium=referral&amp;utm_source=themeforest.net"
                                                 target="_blank">
                                                 <span>
-                                                    © All Rights Reserved PUBTOGEL
+                                                    © All Rights Reserved GOODTOGEL
                                                 </span>
                                             </a>
 
@@ -1558,8 +1558,8 @@
 
                                         <div class="header-site-floating-logo__container" bis_skin_checked="1">
                                             <div class="" bis_skin_checked="1">
-                                                <img src="https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/pubtogel-logo_hgcpru.png"
-                                                    alt="PUBTOGEL LOGO"
+                                                <img src="https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/GOODTOGEL-logo_hgcpru.png"
+                                                    alt="GOODTOGEL LOGO"
                                                     style="max-width: 150px; height: auto; object-fit: contain;"
                                                     data-spm-anchor-id="0.0.header.i0.27e27142EyRkBl">
                                             </div>
@@ -1577,7 +1577,7 @@
                                         <li class="header-categories__links-item">
                                             <a class="header-categories__main-link" data-view="touchOnlyDropdown"
                                                 data-dropdown-target=".js-categories-0-dropdown"
-                                                href="https://banksampah.smansapoke.sch.id/">
+                                                href="https://pvlo-bkk.dld.go.th/">
 
                                                 SITUS TOGEL RESMI
 
@@ -1586,7 +1586,7 @@
                                         <li class="header-categories__links-item">
                                             <a class="header-categories__main-link" data-view="touchOnlyDropdown"
                                                 data-dropdown-target=".js-categories-1-dropdown"
-                                                href="https://banksampah.smansapoke.sch.id/">
+                                                href="https://pvlo-bkk.dld.go.th/">
 
                                                 TOGEL
 
@@ -1595,7 +1595,7 @@
                                         <li class="header-categories__links-item">
                                             <a class="header-categories__main-link" data-view="touchOnlyDropdown"
                                                 data-dropdown-target=".js-categories-2-dropdown"
-                                                href="https://banksampah.smansapoke.sch.id/">
+                                                href="https://pvlo-bkk.dld.go.th/">
 
                                                 BANDAR TOGEL
 
@@ -1603,7 +1603,7 @@
                                         </li>
                                         <li class="header-categories__links-item">
                                             <a class="header-categories__main-link header-categories__main-link--empty"
-                                                href="https://banksampah.smansapoke.sch.id/">
+                                                href="https://pvlo-bkk.dld.go.th/">
 
                                                 TOTO TOGEL
 
@@ -1612,7 +1612,7 @@
                                      </ul>
                                         <div class="header-categories__search" bis_skin_checked="1">
                                             <form id="search" data-view="searchField"
-                                                action="https://banksampah.smansapoke.sch.id/"
+                                                action="https://pvlo-bkk.dld.go.th/"
                                                 accept-charset="UTF-8" method="get">
                                                 <div class="search-field -border-light h-ml2" bis_skin_checked="1">
                                                     <div class="search-field__input" bis_skin_checked="1">
@@ -1647,19 +1647,19 @@
                             <nav class="breadcrumbs h-text-truncate  ">
 
                                 <a class="js-breadcrumb-category"
-                                    href="https://banksampah.smansapoke.sch.id/">PUBTOGEL</a>
+                                    href="https://pvlo-bkk.dld.go.th/">GOODTOGEL</a>
 
-                                <a href="https://banksampah.smansapoke.sch.id/"
+                                <a href="https://pvlo-bkk.dld.go.th/"
                                     class="js-breadcrumb-category">SITUS TOGEL</a>
 
                                 <a class="js-breadcrumb-category"
-                                    href="https://banksampah.smansapoke.sch.id/">TOGEL</a>
+                                    href="https://pvlo-bkk.dld.go.th/">TOGEL</a>
 
                                         <a class="js-breadcrumb-category"
-                                    href="https://banksampah.smansapoke.sch.id/">TOTO TOGEL</a>
+                                    href="https://pvlo-bkk.dld.go.th/">TOTO TOGEL</a>
 
                                         <a class="js-breadcrumb-category"
-                                    href="https://banksampah.smansapoke.sch.id/">SITUS TERPERCAYA</a>
+                                    href="https://pvlo-bkk.dld.go.th/">SITUS TERPERCAYA</a>
                                     
                             </nav>
 
@@ -1676,7 +1676,7 @@
                                     <div class="item-header__price is-hidden-desktop" bis_skin_checked="1">
                                         <a class="js-item-header__cart-button e-btn--3d -color-primary -size-m"
                                             rel="nofollow" title="Add to Cart" data-view="modalAjax"
-                                            href="https://banksampah.smansapoke.sch.id/">
+                                            href="https://pvlo-bkk.dld.go.th/">
                                             <span class="item-header__cart-button-icon">
                                                 <i class="e-icon -icon-cart -margin-right"></i>
                                             </span>
@@ -1691,7 +1691,7 @@
                                 <div class="item-header__details-section" bis_skin_checked="1">
                                     <div class="item-header__author-details" bis_skin_checked="1">
                                         By <a rel="author" class="js-by-author"
-                                            href="https://banksampah.smansapoke.sch.id/">PUBTOGEL</a>
+                                            href="https://pvlo-bkk.dld.go.th/">GOODTOGEL</a>
                                     </div>
                                     <div class="item-header__sales-count" bis_skin_checked="1">
                                         <svg width="16px" height="16px" viewBox="0 0 16 16"
@@ -1704,7 +1704,7 @@
 
                                         </svg>
 
-                                        <strong>756.888</strong> Player Like PUBTOGEL
+                                        <strong>756.888</strong> Player Like GOODTOGEL
                                     </div>
                                     <div class="item-header__envato-highlighted" bis_skin_checked="1">
                                         <strong>GOODTOGEL | DAftar 5 Situs Toto Togel Online Resmi Terpecaya DAn 10 Bandar Togel Terbesar Hadiah 4D 10 Juta</strong>
@@ -1731,10 +1731,10 @@
                                 <ul>
                                     <li class="selected"><a
                                             class="js-item-navigation-item-details t-link -decoration-none"
-                                            href="https://banksampah.smansapoke.sch.id/">PUBTOGEL</a>
+                                            href="https://pvlo-bkk.dld.go.th/">GOODTOGEL</a>
                                     </li>
                                     <li><a class="js-item-navigation-reviews t-link -decoration-none"
-                                            href="https://banksampah.smansapoke.sch.id/"><span>Reviews</span><span>
+                                            href="https://pvlo-bkk.dld.go.th/"><span>Reviews</span><span>
                                                 <div class="rating-detailed-small" bis_skin_checked="1">
                                                     <div class="rating-detailed-small__header" bis_skin_checked="1">
                                                         <div class="rating-detailed-small__stars" bis_skin_checked="1">
@@ -1754,10 +1754,10 @@
                                                 </div>
                                             </span><span class="item-navigation-reviews-comments">3.0K</span></a></li>
                                     <li><a class="js-item-navigation-comments t-link -decoration-none"
-                                            href="https://banksampah.smansapoke.sch.id/"><span>Comments</span><span
+                                            href="https://pvlo-bkk.dld.go.th/"><span>Comments</span><span
                                                 class="item-navigation-reviews-comments">3.0K</span></a></li>
                                     <li><a class="js-item-navigation-support t-link -decoration-none"
-                                            href="https://banksampah.smansapoke.sch.id/">Support</a>
+                                            href="https://pvlo-bkk.dld.go.th/">Support</a>
                                     </li>
                                 </ul>
 
@@ -1845,12 +1845,12 @@
                                 <ul class="right item-bookmarking__left-icons_hidden" data-view="bookmarkStatesLoader">
                                     <li class="js-favorite-widget item-bookmarking__control_icons--favorite"
                                         data-item-id="8988002"><a data-view="modalAjax" class="t-link -decoration-none"
-                                            href="https://banksampah.smansapoke.sch.id/"><span
+                                            href="https://pvlo-bkk.dld.go.th/"><span
                                                 class="item-bookmarking__control--label">Add to Favorites</span></a>
                                     </li>
                                     <li class="js-collection-widget item-bookmarking__control_icons--collection"
                                         data-item-id="8988002"><a data-view="modalAjax" class="t-link -decoration-none"
-                                            href="https://banksampah.smansapoke.sch.id/"><span
+                                            href="https://pvlo-bkk.dld.go.th/"><span
                                                 class="item-bookmarking__control--label">Add to Collection</span></a>
                                     </li>
                                 </ul>
@@ -1873,7 +1873,7 @@
 
 
                             <div bis_skin_checked="1">
-                                <link href="https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/pubtogel-logo_hgcpru.png">
+                                <link href="https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/GOODTOGEL-logo_hgcpru.png">
 
                                 <div class="content-s " bis_skin_checked="1">
                                     <div class="item-bookmarking__left-icons__wrapper" bis_skin_checked="1">
@@ -1881,7 +1881,7 @@
                                             <li class="item-bookmarking__control_icons--favorite">
                                                 <span>
                                                     <a title="Add to Favorites" data-view="modalAjax"
-                                                        href="https://banksampah.smansapoke.sch.id/"><span
+                                                        href="https://pvlo-bkk.dld.go.th/"><span
                                                             class="item-bookmarking__control--label">Add to
                                                             Favorites</span></a>
                                                 </span>
@@ -1890,7 +1890,7 @@
                                             <li class="item-bookmarking__control_icons--collection">
                                                 <span>
                                                     <a title="Add to Collection" data-view="modalAjax"
-                                                        href="https://banksampah.smansapoke.sch.id/">
+                                                        href="https://pvlo-bkk.dld.go.th/">
                                                         <span class="item-bookmarking__control--label">Add to
                                                             Collection</span>
                                                     </a> </span>
@@ -2009,7 +2009,7 @@
                                             <div class="js-item-description-toggle item-description-toggle"
                                                 bis_skin_checked="1">
                                                 <a class="item-description-toggle__link"
-                                                    href="https://banksampah.smansapoke.sch.id/">
+                                                    href="https://pvlo-bkk.dld.go.th/">
                                                     <span>Show More <i class="e-icon -icon-chevron-down"></i></span>
                                                     <span class="item-description-toggle__less">Show Less <i
                                                             class="e-icon -icon-chevron-down -rotate-180"></i></span>
@@ -2052,7 +2052,7 @@
                                             <div id="purchase-form" class="purchase-form" bis_skin_checked="1">
                                                 <form data-view="purchaseForm" data-analytics-has-custom-click="true"
                                                     data-analytics-click-payload="{&quot;eventName&quot;:&quot;add_to_cart&quot;,&quot;eventType&quot;:&quot;user&quot;,&quot;quantityUpdate&quot;:false,&quot;ecommerce&quot;:{&quot;currency&quot;:&quot;USD&quot;,&quot;value&quot;:37.0,&quot;items&quot;:[{&quot;affiliation&quot;:&quot;themeforest&quot;,&quot;item_id&quot;:8988002,&quot;item_name&quot;:&quot;GOODTOGEL | DAftar 5 Situs Toto Togel Online Resmi Terpecaya DAn 10 Bandar Togel Terbesar Hadiah 4D 10 Juta&quot;,&quot;item_brand&quot;:&quot;tokopress&quot;,&quot;item_category&quot;:&quot;wordpress&quot;,&quot;item_category2&quot;:&quot;ecommerce&quot;,&quot;item_category3&quot;:&quot;woocommerce&quot;,&quot;price&quot;:&quot;37&quot;,&quot;quantity&quot;:1}]}}"
-                                                    action="https://banksampah.smansapoke.sch.id/"
+                                                    action="https://pvlo-bkk.dld.go.th/"
                                                     accept-charset="UTF-8" method="post">
                                                     <input type="hidden" name="authenticity_token"
                                                         value="o7V7LGbBjnF9HgzqsCOek0VUbYNaqFcrL72zjeu3cGTv2_7pn5UklFm7XFtDaDCfkbbeD4zdIzwPzjrUhXtbHQ"
@@ -2113,7 +2113,7 @@
                                                                                 <p class="t-body -size-m h-m0">
                                                                                     <a class="t-link -decoration-reversed"
                                                                                         target="_blank"
-                                                                                        href="https://banksampah.smansapoke.sch.id//licenses/standard">View
+                                                                                        href="https://pvlo-bkk.dld.go.th//licenses/standard">View
                                                                                         license details</a>
                                                                                 </p>
                                                                             </div>
@@ -2154,7 +2154,7 @@
                                                                     <li class="t-icon-list__item -icon-ok">
                                                                         <span
                                                                             class="is-visually-hidden">Included:</span>
-                                                                        PUBTOGEL
+                                                                        GOODTOGEL
                                                                     </li>
                                                                     <li class="t-icon-list__item -icon-ok">
                                                                         <span
@@ -2222,7 +2222,7 @@
                                                         </p>
 
                                                         <div class="purchase-form__cta-buttons" bis_skin_checked="1">
-                                                        <p>PUBTOGEL hadir sebagai <a href="https://banksampah.smansapoke.sch.id/" title="Situs Togel">link situs togel terpercaya</a> yang memberikan pengalaman bermain gampang menang JP. Dengan fitur modern, transaksi aman, serta dukungan customer service 24 jam, PUBTOGEL memastikan kenyamanan dan peluang jackpot lebih tinggi untuk semua pemain togel online.</p>   
+                                                        <p>GOODTOGEL hadir sebagai <a href="https://pvlo-bkk.dld.go.th/" title="Situs Togel">link situs togel terpercaya</a> yang memberikan pengalaman bermain gampang menang JP. Dengan fitur modern, transaksi aman, serta dukungan customer service 24 jam, GOODTOGEL memastikan kenyamanan dan peluang jackpot lebih tinggi untuk semua pemain togel online.</p>   
                                                                                                                 <div class="purchase-form__button" bis_skin_checked="1">
                                                             </div>
 
@@ -2252,9 +2252,9 @@
 
 
                                     <div class="t-body -size-s h-text-align-center h-mt2" bis_skin_checked="1">
-                                        © All Rights Reserved PUBTOGEL
+                                        © All Rights Reserved GOODTOGEL
                                         <br>
-                                        <a href="https://banksampah.smansapoke.sch.id/">Contact the PUBTOGEL Help Team</a>
+                                        <a href="https://pvlo-bkk.dld.go.th/">Contact the GOODTOGEL Help Team</a>
                                     </div>
 
                                 </div>
@@ -2286,15 +2286,15 @@
                                             <li class="global-footer-info-links__list-item">
                                                 <ul class="global-footer-sublist">
                                                     <li class="global-footer-sublist__item-title">
-                                                        PUBTOGEL
+                                                        GOODTOGEL
                                                     </li>
                                                     <li class="global-footer-sublist__item h-p0">
                                                         <a class="global-footer__text-link"
-                                                            href="https://banksampah.smansapoke.sch.id//hc/en-us/articles/41383541904281-Envato-Market-Terms">Terms</a>
+                                                            href="https://pvlo-bkk.dld.go.th//hc/en-us/articles/41383541904281-Envato-Market-Terms">Terms</a>
                                                     </li>
                                                     <li class="global-footer-sublist__item h-p0">
                                                         <a class="global-footer__text-link"
-                                                            href="https://banksampah.smansapoke.sch.id//licenses">Licenses</a>
+                                                            href="https://pvlo-bkk.dld.go.th//licenses">Licenses</a>
                                                     </li>
                                                     <li class="global-footer-sublist__item h-p0">
                                                         <a class="global-footer__text-link"
@@ -2322,7 +2322,7 @@
                                                     </li>
                                                     <li class="global-footer-sublist__item h-p0">
                                                         <a class="global-footer__text-link"
-                                                            href="https://banksampah.smansapoke.sch.id/">Help Center</a>
+                                                            href="https://pvlo-bkk.dld.go.th/">Help Center</a>
                                                     </li>
                                                     <li class="global-footer-sublist__item h-p0">
                                                         <a class="global-footer__text-link"
@@ -2337,19 +2337,19 @@
                                                     </li>
                                                     <li class="global-footer-sublist__item h-p0">
                                                         <a class="global-footer__text-link"
-                                                            href="https://banksampah.smansapoke.sch.id/">Community</a>
+                                                            href="https://pvlo-bkk.dld.go.th/">Community</a>
                                                     </li>
                                                     <li class="global-footer-sublist__item h-p0">
                                                         <a class="global-footer__text-link"
-                                                            href="https://banksampah.smansapoke.sch.id/">Blog</a>
+                                                            href="https://pvlo-bkk.dld.go.th/">Blog</a>
                                                     </li>
                                                     <li class="global-footer-sublist__item h-p0">
                                                         <a class="global-footer__text-link"
-                                                            href="https://banksampah.smansapoke.sch.id/">Forums</a>
+                                                            href="https://pvlo-bkk.dld.go.th/">Forums</a>
                                                     </li>
                                                     <li class="global-footer-sublist__item h-p0">
                                                         <a class="global-footer__text-link"
-                                                            href="https://banksampah.smansapoke.sch.id/">Meetups</a>
+                                                            href="https://pvlo-bkk.dld.go.th/">Meetups</a>
                                                     </li>
                                                 </ul>
                                             </li>
@@ -2386,8 +2386,8 @@
 
                                     <div class="global-footer-stats" bis_skin_checked="1">
                                         <div class="global-footer-stats__content" bis_skin_checked="1">
-                                            <img class="global-footer-stats__logo" alt="PUBTOGEL"
-                                                src="https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/pubtogel-logo_hgcpru.png">
+                                            <img class="global-footer-stats__logo" alt="GOODTOGEL"
+                                                src="https://res.cloudinary.com/dbzqmrybn/image/upload/v1757425930/GOODTOGEL-logo_hgcpru.png">
 
                                             <ul class="global-footer-stats__list">
                                                 <li class="global-footer-stats__list-item h-p0">
@@ -2602,7 +2602,7 @@
         </div>
     </div>
     <div id="js-customer-satisfaction-popup" class="survey-popup is-visually-hidden" bis_skin_checked="1">
-        <div class="h-text-align-right" bis_skin_checked="1"><a href="https://banksampah.smansapoke.sch.id/"
+        <div class="h-text-align-right" bis_skin_checked="1"><a href="https://pvlo-bkk.dld.go.th/"
                 id="js-popup-close-button" class="e-alert-box__dismiss-icon"><i class="e-icon -icon-cancel"></i></a>
         </div>
         <div class="survey-popup--section" bis_skin_checked="1">
@@ -2610,7 +2610,7 @@
             <p>We'd like to ask you a few questions to help improve ThemeForest.</p>
         </div>
         <div class="survey-popup--section" bis_skin_checked="1">
-            <a href="https://banksampah.smansapoke.sch.id/" id="js-show-survey-button"
+            <a href="https://pvlo-bkk.dld.go.th/" id="js-show-survey-button"
                 class="e-btn -color-primary -size-m -width-full js-survey-popup--show-survey-button">Sure, take me to
                 the survey</a>
         </div>
@@ -2749,7 +2749,7 @@
         <div class="flyout__link" bis_skin_checked="1">
             <p class="t-body -size-m h-m0">
                 <a class="t-link -decoration-reversed" target="_blank"
-                    href="https://banksampah.smansapoke.sch.id/">View license details</a>
+                    href="https://pvlo-bkk.dld.go.th/">View license details</a>
             </p>
         </div>
     </div><iframe height="0" width="0" style="display: none; visibility: hidden;"></iframe><iframe
